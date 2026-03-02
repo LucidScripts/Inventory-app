@@ -32,8 +32,8 @@ My development approach focuses on building incrementally with frequent testing.
 
 ## Project Files
 
-- **3D Scene ZIP**: `7-1_FinalProjectMilestones.zip` - Contains the complete Visual Studio project with source code, executable, and assets
-- **Design Decisions Document**: `Design_Decisions.pdf` - Documents the design choices, challenges, and solutions throughout the project development
+- **3D Scene ZIP**: `CozyScene.zip` - Contains the complete Visual Studio project with source code, executable, and assets
+
 
 ## How to Run
 
